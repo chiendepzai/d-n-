@@ -1,0 +1,16 @@
+// // File: .sequelizerc (NỘI DUNG ĐÚNG)
+// const path = require('path');
+
+// module.exports = {
+//   // Đường dẫn đến file cấu hình CSDL
+//   'config': path.resolve('sequelize.config.js'),
+
+//   // Đường dẫn đến thư mục chứa các model
+//   'models-path': path.resolve('src', 'models'),
+
+//   // Đường dẫn đến thư mục chứa các file seeder
+//   'seeders-path': path.resolve('src', 'seeders'),
+
+//   // Đường dẫn đến thư mục chứa các file migration
+//   'migrations-path': path.resolve('src', 'migrations')
+// };

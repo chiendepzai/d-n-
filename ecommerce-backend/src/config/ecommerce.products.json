@@ -1,0 +1,354 @@
+[{
+  "_id": {
+    "$oid": "667bd0000000000000000c03"
+  },
+  "name": "Quần Jeans Nam Slim-fit Co Giãn",
+  "slug": "quan-jeans-nam-slim-fit-co-gian",
+  "description": "Quần jeans ống côn, chất liệu denim cao cấp...",
+  "price": 450000,
+  "originalPrice": 500000,
+  "discount": 10,
+  "category": {
+    "$oid": "667ba0000000000000000a03"
+  },
+  "images": [
+    "https://bootstrapmade.com/content/demo/NiceShop/assets/img/product/product-m-1.webp"
+  ],
+  "sizes": [
+    {
+      "name": "M",
+      "stock": 30
+    },
+    {
+      "name": "L",
+      "stock": 30
+    },
+    {
+      "name": "XL",
+      "stock": 20
+    }
+  ],
+  "colors": [
+    {
+      "name": "Xanh Đậm",
+      "code": "#00008B",
+      "stock": 80
+    }
+  ],
+  "stock": 80,
+  "sold": 65,
+  "rating": 0,
+  "reviews": [],
+  "isFeatured": false,
+  "isActive": true,
+  "brand": {
+    "$oid": "667bc0000000000000000b03"
+  },
+  "createdAt": {
+    "$date": "2025-10-19T17:00:00.000Z"
+  },
+  "updatedAt": {
+    "$date": "2025-10-19T17:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "667bd0000000000000000c05"
+  },
+  "name": "Áo Polo Nam Phối Cổ",
+  "slug": "ao-polo-nam-phoi-co",
+  "description": "Áo polo chất thun cá sấu...",
+  "price": 320000,
+  "originalPrice": 400000,
+  "discount": 20,
+  "category": {
+    "$oid": "667ba0000000000000000a01"
+  },
+  "images": [
+    "https://bootstrapmade.com/content/demo/NiceShop/assets/img/product/product-f-4.webp"
+  ],
+  "sizes": [
+    {
+      "name": "S",
+      "stock": 10
+    },
+    {
+      "name": "M",
+      "stock": 20
+    },
+    {
+      "name": "L",
+      "stock": 20
+    },
+    {
+      "name": "XL",
+      "stock": 10
+    }
+  ],
+  "colors": [
+    {
+      "name": "Xanh Navy",
+      "code": "#000080",
+      "stock": 60
+    }
+  ],
+  "stock": 60,
+  "sold": 90,
+  "rating": 4.7,
+  "reviews": [],
+  "isFeatured": true,
+  "isActive": true,
+  "brand": {
+    "$oid": "667bc0000000000000000b01"
+  },
+  "createdAt": {
+    "$date": "2025-10-18T12:00:00.000Z"
+  },
+  "updatedAt": {
+    "$date": "2025-10-18T12:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "667bd0000000000000000c06"
+  },
+  "name": "Quần Kaki Ống Suông",
+  "slug": "quan-kaki-ong-suong",
+  "description": "Quần kaki form ống suông...",
+  "price": 420000,
+  "originalPrice": 420000,
+  "discount": 0,
+  "category": {
+    "$oid": "667ba0000000000000000a03"
+  },
+  "images": [
+    "https://bootstrapmade.com/content/demo/NiceShop/assets/img/product/product-m-2.webp"
+  ],
+  "sizes": [
+    {
+      "name": "M",
+      "stock": 15
+    },
+    {
+      "name": "L",
+      "stock": 20
+    },
+    {
+      "name": "XL",
+      "stock": 5
+    }
+  ],
+  "colors": [
+    {
+      "name": "Be",
+      "code": "#F5F5DC",
+      "stock": 40
+    }
+  ],
+  "stock": 40,
+  "sold": 35,
+  "rating": 0,
+  "reviews": [],
+  "isFeatured": false,
+  "isActive": true,
+  "brand": {
+    "$oid": "667bc0000000000000000b03"
+  },
+  "createdAt": {
+    "$date": "2025-10-20T11:00:00.000Z"
+  },
+  "updatedAt": {
+    "$date": "2025-10-20T11:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "667bd0000000000000000c07"
+  },
+  "name": "Áo Sơ Mi Lụa Dài Tay",
+  "slug": "ao-so-mi-lua-dai-tay",
+  "description": "Chất liệu lụa nến cao cấp...",
+  "price": 490000,
+  "originalPrice": 490000,
+  "discount": 0,
+  "category": {
+    "$oid": "667ba0000000000000000a01"
+  },
+  "images": [
+    "https://bootstrapmade.com/content/demo/NiceShop/assets/img/product/product-m-3.webp"
+  ],
+  "sizes": [
+    {
+      "name": "M",
+      "stock": 10
+    },
+    {
+      "name": "L",
+      "stock": 10
+    }
+  ],
+  "colors": [
+    {
+      "name": "Trắng",
+      "code": "#FFFFFF",
+      "stock": 20
+    }
+  ],
+  "stock": 20,
+  "sold": 10,
+  "rating": 5,
+  "reviews": [],
+  "isFeatured": false,
+  "isActive": true,
+  "brand": {
+    "$oid": "667bc0000000000000000b05"
+  },
+  "createdAt": {
+    "$date": "2025-10-23T10:00:00.000Z"
+  },
+  "updatedAt": {
+    "$date": "2025-10-23T10:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "667bd0000000000000000c08"
+  },
+  "name": "Áo Thun Oversize Họa Tiết",
+  "slug": "ao-thun-oversize-hoa-tiet",
+  "description": "Áo thun form rộng unisex...",
+  "price": 300000,
+  "originalPrice": 300000,
+  "discount": 0,
+  "category": {
+    "$oid": "667ba0000000000000000a01"
+  },
+  "images": [
+    "https://bootstrapmade.com/content/demo/NiceShop/assets/img/product/product-m-4.webp"
+  ],
+  "sizes": [
+    {
+      "name": "L",
+      "stock": 30
+    },
+    {
+      "name": "XL",
+      "stock": 30
+    }
+  ],
+  "colors": [
+    {
+      "name": "Xanh Biển",
+      "code": "#007FFF",
+      "stock": 60
+    }
+  ],
+  "stock": 60,
+  "sold": 75,
+  "rating": 4.8,
+  "reviews": [],
+  "isFeatured": false,
+  "isActive": true,
+  "brand": {
+    "$oid": "667bc0000000000000000b06"
+  },
+  "createdAt": {
+    "$date": "2025-10-17T15:00:00.000Z"
+  },
+  "updatedAt": {
+    "$date": "2025-10-17T15:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "667bd0000000000000000c09"
+  },
+  "name": "Quần Jogger Thun Gân",
+  "slug": "quan-jogger-thun-gan",
+  "description": "Quần jogger thể thao...",
+  "price": 280000,
+  "originalPrice": 350000,
+  "discount": 20,
+  "category": {
+    "$oid": "667ba0000000000000000a03"
+  },
+  "images": [
+    "https://bootstrapmade.com/content/demo/NiceShop/assets/img/product/product-m-5.webp"
+  ],
+  "sizes": [
+    {
+      "name": "M",
+      "stock": 20
+    },
+    {
+      "name": "L",
+      "stock": 20
+    },
+    {
+      "name": "XL",
+      "stock": 10
+    }
+  ],
+  "colors": [
+    {
+      "name": "Đen",
+      "code": "#000000",
+      "stock": 50
+    }
+  ],
+  "stock": 50,
+  "sold": 40,
+  "rating": 0,
+  "reviews": [],
+  "isFeatured": false,
+  "isActive": true,
+  "brand": {
+    "$oid": "667bc0000000000000000b07"
+  },
+  "createdAt": {
+    "$date": "2025-10-21T13:00:00.000Z"
+  },
+  "updatedAt": {
+    "$date": "2025-10-21T13:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "667bd0000000000000000c10"
+  },
+  "name": "Áo Thun Ba Lỗ (Ngừng kinh doanh)",
+  "slug": "ao-thun-ba-lo-ngung-kinh-doanh",
+  "description": "Mẫu cũ, đã ngừng kinh doanh...",
+  "price": 150000,
+  "originalPrice": 150000,
+  "discount": 0,
+  "category": {
+    "$oid": "667ba0000000000000000a01"
+  },
+  "images": [
+    "https://bootstrapmade.com/content/demo/NiceShop/assets/img/product/product-m-6.webp"
+  ],
+  "sizes": [],
+  "colors": [
+    {
+      "name": "Trắng",
+      "code": "#FFFFFF",
+      "stock": 0
+    }
+  ],
+  "stock": 0,
+  "sold": 200,
+  "rating": 4,
+  "reviews": [],
+  "isFeatured": false,
+  "isActive": false,
+  "brand": {
+    "$oid": "667bc0000000000000000b01"
+  },
+  "createdAt": {
+    "$date": "2024-01-15T10:00:00.000Z"
+  },
+  "updatedAt": {
+    "$date": "2024-09-30T10:00:00.000Z"
+  }
+}]
